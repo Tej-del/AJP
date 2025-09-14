@@ -1,0 +1,21 @@
+{
+  "user_profile": {
+    "name": "M TEJA",
+    "email": "tejatheju703@gmail.com",
+    "phone": "+911234567890",
+    "resume_path": "C:\\Users\\Tej\\TEJ(1.0).pdf",
+    "years_experience": "Fresher",
+    "linkedin_username": "tejatheju703@gmail.com",
+    "linkedin_password": "Teja@#3333",
+    "naukri_username": "tejatheju703@gmail.com",
+    "naukri_password": "Reddot@3388"
+  },
+  "settings": {
+    "max_applications": 50,
+    "auto_submit": true,
+    "headless_browser": false,
+    "parallel_searching": true,
+    "max_search_pages": 10,
+    "relevance_threshold": 3
+  }
+}
